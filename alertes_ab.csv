@@ -1,9 +1,9 @@
 feature_id,nom_zone,niveau,nb_alertes,alertes,details,maj
-fea1-1971,d.m. de Willow Creek près de Claresholm et Stavely,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
-fea1-1990,d.m. de Ranchland,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
-fea1-1991,d.m. de Pincher Creek près de Cowley Burmis et Maycroft,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
-fea1-1992,rés. ind. Piikani,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
-fea1-1993,municipalité de Crowsnest Pass incluant Coleman et Frank,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
+fea1-1971,d.m. de Willow Creek près de Claresholm et Stavely,Bulletin (gris),1,Bulletin météo,Bulletin météorologique spécial (gris),2026-12-28 05 h 52 (HNR) [TEST]
+fea1-1990,d.m. de Ranchland,Jaune — 1 alerte,1,Vent,Avertissement de vent (jaune),2026-12-28 05 h 52 (HNR) [TEST]
+fea1-1991,d.m. de Pincher Creek près de Cowley Burmis et Maycroft,Jaune — 2+ alertes,2,Vent + Poudrerie (avis),Avertissement de vent (jaune) | Avis de poudrerie (jaune),2026-12-28 05 h 52 (HNR) [TEST]
+fea1-1992,rés. ind. Piikani,Orange,1,Blizzard,Avertissement de blizzard (orange),2026-12-28 05 h 52 (HNR) [TEST]
+fea1-1993,municipalité de Crowsnest Pass incluant Coleman et Frank,Rouge,1,Tornade,Avertissement de tornade (rouge),2026-12-28 05 h 52 (HNR) [TEST]
 fea1-1994,d.m. de Pincher Creek près du Beauvais Lake Provincial Park,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
 fea1-1995,d.m. de Pincher Creek près de Pincher Creek et Twin Butte,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
 fea1-1996,parc nat. des Lacs-Waterton et rés. ind. Blood 148A,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 06 h 12 (HNC)
